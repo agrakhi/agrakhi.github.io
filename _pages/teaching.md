@@ -6,6 +6,7 @@ author_profile: false
 ---
 
 ## IIT Madras
+- MA 5115: Regression and Time Series Analysis (Jan-Apr 2027)
 - MA 5104: Statistical Inference and Learning (July-Dec 2026). The course materials can be found [here](https://github.com/agrakhi/ma5104-stat-inference-and-learning)
 - MA 5755: Data Analysis & Visualization in R/Python/SQL (Jan-Apr 2026). The course materials can be found [here](https://github.com/ma5755-datavisual-iitm/MA5755).
 - MA 5750: Applied Statistics (July-Dec 2025)
