@@ -7,6 +7,8 @@ author_profile: false
 
 | Location | Date | Event |
 |---|---|---|
+| Chennai, India | 2026 | Invited: ISBIS-StatFin, Chennai Mathematical Institute |
+| Taipei, Taiwan | 2026 | Invited: CEDA (in memory of Prof. Ching-Shui Cheng) |
 | Jalandhar, India | 2026 | Invited: Dr. B. R. Ambedkar National Institute of Technology Jalandhar |
 | Chennai, India | 2025 | Seminar (Chief Guest on National Mathematics Day): Hindustan Institute of Technology & Science |
 | Chennai, India | 2025 | Seminar: Indian Institute of Technology Madras |
